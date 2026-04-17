@@ -60,32 +60,6 @@ PlmTelemetryDashboard/
 - **Status Display**: Network connection status with color coding
 - **Dark Theme**: Professional dark UI (#1e1e1e) with accent colors
 
-## How to Open & Build
-
-### Option 1: Visual Studio (Recommended)
-
-1. Open **Visual Studio 2022** or later
-2. File → Open → Folder
-3. Navigate to `PlmTelemetryDashboard` folder
-4. Visual Studio will auto-detect the `.csproj` file
-5. Press **Ctrl+Shift+B** to build
-6. Press **F5** to run
-
-### Option 2: Visual Studio Code
-
-1. Open the folder in VS Code
-2. Install C# Dev Kit extension (Microsoft)
-3. Terminal → New Terminal
-4. Run: `dotnet build`
-5. Run: `dotnet run`
-
-### Option 3: Command Line
-
-```powershell
-cd "Laser & Weld Telemetry Dashboard"
-dotnet build
-dotnet run
-```
 
 ## Key Features
 
@@ -168,21 +142,6 @@ When showing this to hiring managers:
 5. **"Production-ready"** - Async-capable (DispatcherTimer), proper namespace organization
 6. **"Modern .NET"** - Built on .NET 8, not legacy Framework
 
-## Git Integration
-
-Included `.gitignore` prevents committing:
-
-- `bin/` and `obj/` directories
-- `.vs/` cache
-- `*.user` files
-- NuGet packages
-
-```bash
-git init
-git add .
-git commit -m "Initial MVVM telemetry dashboard"
-```
-
 ## Next Steps
 
 - Add real TCP/IP socket communication
@@ -190,7 +149,3 @@ git commit -m "Initial MVVM telemetry dashboard"
 - Add charts/graphing with LiveCharts or OxyPlot
 - Create alarm thresholds and notifications
 - Add configuration file support
-
----
-
-**Built to impress in interviews and deployable to production.** 🚀
