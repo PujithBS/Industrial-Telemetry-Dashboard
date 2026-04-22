@@ -131,17 +131,6 @@ NetworkStream stream = client.GetStream();
 // Parse incoming data and update TelemetryData properties
 ```
 
-## Interview Talking Points
-
-When showing this to hiring managers:
-
-1. **"This demonstrates MVVM"** - Point out how ViewModel is completely separate from UI, making it testable
-2. **"Real machine knowledge"** - Variable names (TRUMPF, PAM WELD) prove you understand hardware
-3. **"Enterprise patterns"** - RelayCommand, INotifyPropertyChanged, binding architecture
-4. **"Scalable design"** - New sensors can be added without touching existing code
-5. **"Production-ready"** - Async-capable (DispatcherTimer), proper namespace organization
-6. **"Modern .NET"** - Built on .NET 8, not legacy Framework
-
 ## Next Steps
 
 - Add real TCP/IP socket communication
