@@ -88,48 +88,6 @@ PlmTelemetryDashboard/
 | **INotifyPropertyChanged** | MachineTelemetry | Notifies UI of data changes             |
 | **Dependency Injection**   | MainWindow.xaml  | Injects MainViewModel into XAML         |
 
-## How to Extend
-
-### Add a New Sensor
-
-1. Add property to `MachineTelemetry.cs`:
-
-```csharp
-private double _newSensorValue;
-public double NewSensorValue
-{
-    get => _newSensorValue;
-    set { _newSensorValue = value; OnPropertyChanged(); }
-}
-```
-
-2. Update `SimulatePlcData()` in `MainViewModel.cs`:
-
-```csharp
-TelemetryData.NewSensorValue = _random.NextDouble() * 100;
-```
-
-3. Add UI binding in `MainWindow.xaml`:
-
-```xml
-<StackPanel>
-    <TextBlock Text="Sensor Name"/>
-    <ProgressBar Value="{Binding TelemetryData.NewSensorValue}" Maximum="100"/>
-</StackPanel>
-```
-
-### Real TCP/IP Integration
-
-Replace `SimulatePlcData()` with actual socket communication:
-
-```csharp
-using System.Net.Sockets;
-
-// Connect to real PLC
-TcpClient client = new TcpClient("192.168.1.100", 502);
-NetworkStream stream = client.GetStream();
-// Parse incoming data and update TelemetryData properties
-```
 
 ## Next Steps
 
